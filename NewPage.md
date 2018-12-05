@@ -1,1 +1,0 @@
-This is my first new page of the wiki

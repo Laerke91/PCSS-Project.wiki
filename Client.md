@@ -1,4 +1,5 @@
-# Overview
+# The Client
+## Overview
 The client program is the program the user will be interacting with and is the only one able to directly receive user commands. 
 The main functionality of the client is to receive, interpret and send messages from and to the server. 
 Before the main function of the program, is a small handful of custom functions, their purpose is to send and receive messages for the client and help not cluttering the main function itself. 

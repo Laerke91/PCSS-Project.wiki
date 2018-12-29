@@ -10,7 +10,7 @@ The server is where all the main computing is handled for the program. It have s
 The 'Enums' class is not a "real" class per say, but instead a central place for enums to be stored. The enums within the header is used for navigating the menu - "menuNav" - and when the players pick attacks - "AttackType". Both of these serve as keywords for the program to use in various switches. 
 
 ### Unit, Hero and CPU
-'Unit' is the superclass to both 'Hero'. 'Unit' contains the essential data for both players, such as their base stats and their variable type as well as getters and setters for these. It contains no functions, as those are defined within 'Hero' and 'CPU' instead. 
+'Unit' is the superclass to 'Hero'. 'Unit' contains the essential data for both players, such as their base stats and their variable type as well as getters and setters for these. It contains no functions, as those are defined within 'Hero' and 'CPU' instead. 
 'Hero' contains functions for determining which attack is chosen as well as applying and calculating damage. 
 'CPU' is a subclass to 'Hero' as many of the same functions are needed, but since it is not run by a person, it needs its own functions to work as a player instead. 
 
